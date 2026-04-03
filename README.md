@@ -1,16 +1,75 @@
-# React + Vite
+# 🍱 HomeFeast – Homemade Tiffin & Food Service Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+HomeFeast is a frontend web application that connects users with local home cooks who provide fresh, hygienic, and affordable homemade meals. The main goal of this project is to make it easy for users, especially students and working professionals, to find and order home-style food.
+This project is built as a frontend MVP (Minimum Viable Product), focusing on UI, user flow, and core functionality without backend integration.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
+https://homefeast-frontend.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📌 Features
 
-## React Compiler
+* Browse multiple tiffin and food providers
+* View provider details including cuisine, rating, and pricing
+* Filter providers based on cuisine and price
+* View menu items for each provider
+* Add and remove items from cart
+* Subscription plans (Daily, Weekly, Monthly)
+* Checkout functionality
+* Order history page
+* Fully functional navigation using React Router
+* Clean and responsive user interface
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+* React.js (Vite)
+* JavaScript
+* CSS
+* React Router
+* useState (for state management)
+* Vercel (for deployment)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ⚙️ How It Works
+
+* User visits the home page and clicks on “Explore Meals”
+* User can browse different food providers
+* Filters can be applied to narrow down results
+* Clicking on a provider shows detailed menu items
+* User can add items to cart or choose a subscription plan
+* Items are added to the cart and can be removed if needed
+* On checkout, items are moved to order history
+* Orders can be viewed on the orders page
+
+## 📊 Project Scope
+
+This project is a frontend MVP, which means it focuses on the basic working version of the application.
+
+### Included:
+
+* User interface and design
+* Navigation between pages
+* Functional features using dummy data
+
+### Not Included:
+
+* Backend (Node.js, APIs)
+* Database
+* Authentication system
+* Payment integration
+
+## 🧠 Learnings
+
+* Built a complete multi-page React application
+* Learned routing using React Router
+* Managed application state using useState
+* Structured components and pages properly
+* Deployed a live project using Vercel
+
+## 🔮 Future Improvements
+
+* Add backend and database integration
+* Implement user authentication
+* Add online payment system
+* Improve UI with animations and better responsiveness
+
+## 🙌 Conclusion
+HomeFeast is a complete frontend project based on a real-world concept. It demonstrates core frontend development skills such as UI design, routing, state management, and deployment. The project provides a smooth and functional user experience for browsing and ordering homemade food.
